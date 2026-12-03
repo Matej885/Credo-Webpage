@@ -1,0 +1,24 @@
+
+backend:
+  name: github
+  repo: Matej885/Credo
+  branch: main
+  base_url: https://credo-cms-oauth.matej-sustek999.workers.dev
+  auth_endpoint: /auth
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "test"
+    label: "Test administrácie"
+    files:
+      - name: "test"
+        label: "Testovací text"
+        file: "admin/test-content.yml"
+        fields:
+          - name: "message"
+            label: "Testovacia správa"
+            widget: "string"
