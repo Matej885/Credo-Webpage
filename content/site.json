@@ -1,36 +1,95 @@
 
 {
   "hero": {
-    "eyebrow": "Účtovníctvo s istotou",
-    "title": "CREDO",
-    "description": "Profesionálne účtovné služby",
-    "values": "Spoľahlivosť, odbornosť a individuálny prístup",
+    "eyebrow": "ING. ZUZANA ŠUSTEKOVÁ",
+    "title": "Účtovníctvo, mzdy, dane a poradenstvo.",
+    "description": "Odborné účtovnícke služby pre firmy, živnostníkov a neziskové organizácie v Žiline.",
+    "values": "Dôvera, presnosť, spoľahlivosť, zodpovednosť, diskrétnosť a individuálny prístup – to je naše CREDO.",
     "experienceNumber": "25+",
     "experienceTitle": "Rokov skúseností",
-    "experienceDescription": "Dlhoročné skúsenosti v oblasti účtovníctva"
+    "experienceDescription": "V oblasti účtovníctva a financií"
   },
   "partners": {
-    "eyebrow": "Naši klienti",
-    "title": "Dôvera, ktorá trvá",
-    "description": "Spolupracujeme s rôznymi organizáciami",
-    "items": []
+    "eyebrow": "NAŠA SPOLUPRÁCA",
+    "title": "Firmy, ktoré využívajú naše služby",
+    "description": "Spolupracujeme s firmami a organizáciami z rôznych oblastí. Každému klientovi poskytujeme individuálny prístup a spoľahlivé účtovné služby.",
+    "items": [
+      {
+        "name": "GALEA SK, s.r.o.",
+        "description": "Nábytkové komponenty a vybavenie interiérov.",
+        "url": "https://www.galea.sk"
+      },
+      {
+        "name": "Slovenský Červený kríž, ÚzS Žilina",
+        "description": "Humanitárna organizácia zameraná na pomoc ľuďom.",
+        "url": "https://www.redcross.sk"
+      },
+      {
+        "name": "Súkromné centrum poradenstva a prevencie",
+        "description": "Odborné poradenské služby a podpora detí, žiakov a ich rodín.",
+        "url": "https://scppstrecno.sk/"
+      },
+      {
+        "name": "Centrum včasnej intervencie Žilina, n.o.",
+        "description": "Pomoc deťom so zdravotným znevýhodnením a ich rodinám.",
+        "url": "https://www.cvizilina.sk/"
+      },
+      {
+        "name": "Súkromné centrum poradenstva a prevencie CVI",
+        "description": "Odborné poradenstvo a podpora detí, žiakov a ich rodín v rámci Centra včasnej intervencie.",
+        "url": "https://www.cvizilina.sk/sukromne-centrum-poradenstva-a-prevencie"
+      }
+    ]
   },
   "services": {
-    "eyebrow": "Naše služby",
-    "title": "Čo ponúkame",
-    "description": "Komplexné účtovné služby",
-    "items": []
+    "eyebrow": "NAŠE SLUŽBY",
+    "title": "Čo pre vás môžeme urobiť",
+    "description": "Poskytujeme komplexné účtovné služby, spracovanie miezd, daňové poradenstvo a individuálny prístup ku každému klientovi.",
+    "items": [
+      {
+        "title": "Účtovníctvo",
+        "description": "Vedenie účtovníctva pre firmy, živnostníkov a neziskové organizácie."
+      },
+      {
+        "title": "Mzdy a personalistika",
+        "description": "Spracovanie miezd, personalistické služby a poradenstvo v oblasti pracovného práva."
+      },
+      {
+        "title": "Daňové priznania",
+        "description": "Príprava a podanie daňových priznaní pre fyzické a právnické osoby."
+      },
+      {
+        "title": "Poradenstvo",
+        "description": "Odborné účtovné a daňové poradenstvo pre optimalizáciu vašich financií."
+      }
+    ]
   },
   "software": {
-    "eyebrow": "Technológie",
-    "title": "Používané nástroje",
-    "description": "Pracujeme s modernými nástrojmi",
-    "items": [],
-    "note": ""
+    "eyebrow": "NÁSTROJE",
+    "title": "Technológie, na ktoré sa spolieham",
+    "description": "Pri vedení účtovníctva a spracovaní miezd využívam osvedčené softvérové riešenia, ktoré podporujú presnosť a spoľahlivosť mojej práce.",
+    "items": [
+      {
+        "title": "MRP K/S",
+        "tag": "ÚČTOVNÍCTVO",
+        "description": "Vedenie jednoduchého aj podvojného účtovníctva."
+      },
+      {
+        "title": "OMEGA – KROS",
+        "tag": "ÚČTOVNÍCTVO",
+        "description": "Softvérové riešenie na vedenie podvojného účtovníctva."
+      },
+      {
+        "title": "MRP Mzdy a personalistika",
+        "tag": "MZDY A PERSONALISTIKA",
+        "description": "Spracovanie miezd a vedenie personálnej agendy."
+      }
+    ],
+    "note": "V minulosti sa pri účtovníctve neziskových organizácií využíval aj program MADO. V súvislosti s prechodom na eFaktúru postupne prechádzame na riešenia MRP a KROS."
   },
   "contact": {
-    "eyebrow": "Kontakt",
-    "title": "Ozvite sa nám",
-    "description": "Radi vám pomôžeme"
+    "eyebrow": "KONTAKTUJTE NÁS",
+    "title": "Poďme spolupracovať.",
+    "description": "Máte záujem o naše služby alebo potrebujete poradiť? Vyplňte formulár a my sa vám ozveme."
   }
 }
