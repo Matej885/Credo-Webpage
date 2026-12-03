@@ -1,7 +1,6 @@
-
 backend:
   name: github
-  repo: Matej885/Credo
+  repo: Matej885/Credo-Webpage
   branch: main
   base_url: https://credo-cms-oauth.matej-sustek999.workers.dev
   auth_endpoint: /auth
@@ -12,13 +11,78 @@ public_folder: "/images/uploads"
 publish_mode: simple
 
 collections:
-  - name: "test"
-    label: "Test administrácie"
+  - name: "site"
+    label: "Obsah webu"
     files:
-      - name: "test"
-        label: "Testovací text"
-        file: "admin/test-content.yml"
+      - name: "homepage"
+        label: "Hlavná stránka"
+        file: "content/site.json"
+        format: "json"
         fields:
-          - name: "message"
-            label: "Testovacia správa"
-            widget: "string"
+          - label: "Úvodná sekcia"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Horný nadpis", name: "eyebrow", widget: "string" }
+              - { label: "Hlavný nadpis", name: "title", widget: "string" }
+              - { label: "Popis", name: "description", widget: "text" }
+              - { label: "Hodnoty CREDO", name: "values", widget: "text" }
+              - { label: "Počet rokov", name: "experienceNumber", widget: "string" }
+              - { label: "Nadpis skúseností", name: "experienceTitle", widget: "string" }
+              - { label: "Popis skúseností", name: "experienceDescription", widget: "string" }
+
+          - label: "Naši klienti"
+            name: "partners"
+            widget: "object"
+            fields:
+              - { label: "Horný nadpis", name: "eyebrow", widget: "string" }
+              - { label: "Nadpis sekcie", name: "title", widget: "string" }
+              - { label: "Popis sekcie", name: "description", widget: "text" }
+              - label: "Zoznam klientov"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.name}}"
+                fields:
+                  - { label: "Názov klienta", name: "name", widget: "string" }
+                  - { label: "Popis", name: "description", widget: "text" }
+                  - { label: "Webová stránka", name: "url", widget: "string", required: false }
+
+          - label: "Služby"
+            name: "services"
+            widget: "object"
+            fields:
+              - { label: "Horný nadpis", name: "eyebrow", widget: "string" }
+              - { label: "Nadpis sekcie", name: "title", widget: "string" }
+              - { label: "Popis sekcie", name: "description", widget: "text" }
+              - label: "Zoznam služieb"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Názov služby", name: "title", widget: "string" }
+                  - { label: "Popis", name: "description", widget: "text" }
+
+          - label: "Používané nástroje"
+            name: "software"
+            widget: "object"
+            fields:
+              - { label: "Horný nadpis", name: "eyebrow", widget: "string" }
+              - { label: "Nadpis sekcie", name: "title", widget: "string" }
+              - { label: "Popis sekcie", name: "description", widget: "text" }
+              - label: "Zoznam nástrojov"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Názov", name: "title", widget: "string" }
+                  - { label: "Kategória", name: "tag", widget: "string" }
+                  - { label: "Popis", name: "description", widget: "text" }
+              - { label: "Doplňujúca poznámka", name: "note", widget: "text" }
+
+          - label: "Kontakt"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Horný nadpis", name: "eyebrow", widget: "string" }
+              - { label: "Nadpis sekcie", name: "title", widget: "string" }
+              - { label: "Popis", name: "description", widget: "text" }
