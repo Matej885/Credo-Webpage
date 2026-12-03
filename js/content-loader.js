@@ -1,7 +1,7 @@
 
 async function loadSiteContent() {
     try {
-        const response = await fetch("./content/site.json");
+        const response = await fetch("./content/site.json")
 
         if (!response.ok) {
             throw new Error("Nepodarilo sa načítať obsah webu.");
