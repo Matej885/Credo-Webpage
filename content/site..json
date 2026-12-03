@@ -1,0 +1,36 @@
+
+{
+  "hero": {
+    "eyebrow": "Účtovníctvo s istotou",
+    "title": "CREDO",
+    "description": "Profesionálne účtovné služby",
+    "values": "Spoľahlivosť, odbornosť a individuálny prístup",
+    "experienceNumber": "25+",
+    "experienceTitle": "Rokov skúseností",
+    "experienceDescription": "Dlhoročné skúsenosti v oblasti účtovníctva"
+  },
+  "partners": {
+    "eyebrow": "Naši klienti",
+    "title": "Dôvera, ktorá trvá",
+    "description": "Spolupracujeme s rôznymi organizáciami",
+    "items": []
+  },
+  "services": {
+    "eyebrow": "Naše služby",
+    "title": "Čo ponúkame",
+    "description": "Komplexné účtovné služby",
+    "items": []
+  },
+  "software": {
+    "eyebrow": "Technológie",
+    "title": "Používané nástroje",
+    "description": "Pracujeme s modernými nástrojmi",
+    "items": [],
+    "note": ""
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Ozvite sa nám",
+    "description": "Radi vám pomôžeme"
+  }
+}
